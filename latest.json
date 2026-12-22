@@ -1,14 +1,12 @@
 {
-  "version": "0.4.2",
-  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.2/IFC-Studio-Setup-0.4.2.exe",
-  "sha256": "342a55bc556a12f0df2089b1823add24679a5dd1aedca398ca4462a4886dfc9b",
-  "size": 68314645,
-  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.2.png",
-  "title": "Your model's data now arrives in Cobalt as one clear set of tables.",
+  "version": "0.4.3",
+  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.3/IFC-Studio-Setup-0.4.3.exe",
+  "sha256": "bddd004f467091cd25283de8288f3993a060c5c75dc521f7a3a9d894300533ad",
+  "size": 68317562,
+  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.3.png",
+  "title": "You can now check for updates whenever you like.",
   "notes": [
-    "Send to Cobalt makes these tables: Project, Site, Building, Levels, Spaces, Types, Elements, and Systems when the model has them",
-    "Type properties are only in Types. Element properties are only in Elements",
-    "Properties that don't apply to an element say n/a, so only real gaps count as warnings",
-    "Closing IFC Studio while a model is loading no longer shows an error"
+    "Check for updates is in the account menu, at the top of the window",
+    "It tells you when you already have the latest version"
   ]
 }
