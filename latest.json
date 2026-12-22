@@ -1,15 +1,15 @@
 {
-  "version": "0.4.7",
-  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.7/IFC-Studio-Setup-0.4.7.exe",
-  "sha256": "ee864ce4443e6afefcc20882c39ab4a38a1ea4b8599b5e17a2f85008e7cbf2dc",
-  "size": 68333197,
-  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.7.png",
-  "title": "Your work is safer, and the screens are tidier.",
+  "version": "0.4.8",
+  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.8/IFC-Studio-Setup-0.4.8.exe",
+  "sha256": "b7ae7e467d2dc7a72a0dd1167ca85698675d18d70c6b8d2e2ac5f2c746c90252",
+  "size": 68393200,
+  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.8.png",
+  "title": "Export your 4D sequence in 4K.",
   "notes": [
-    "IFC Studio asks before closing when a model has unsaved changes",
-    "If a save doesn't work, you're told, and the old file stays as it was",
-    "Files from other people are opened more safely",
-    "Searching for \"door\" now shows the doors first",
-    "Clearer text, tidier panels and fixes for small windows"
+    "4D planning, Export 4K makes a sharp 3840 x 2160 video of the whole programme",
+    "It's smooth even with big models, and working cranes keep moving",
+    "You see the progress, can cancel, and the video is kept until it's saved",
+    "4K is also a video size in File, Settings, 4D planning",
+    "Closing the window now always ends IFC Studio completely"
   ]
 }
