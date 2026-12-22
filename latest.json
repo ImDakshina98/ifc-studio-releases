@@ -1,13 +1,14 @@
 {
-  "version": "0.4.4",
-  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.4/IFC-Studio-Setup-0.4.4.exe",
-  "sha256": "6f3fec99cb2da6e58c30ebc928fcad7cd1489f032a62de2c8adb83bdfda14ee9",
-  "size": 68314538,
-  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.4.png",
+  "version": "0.4.5",
+  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.5/IFC-Studio-Setup-0.4.5.exe",
+  "sha256": "746292bb5fbbfb285c8ba66a24e088ee8b48de5ec6bc127ea26124c6c1a87088",
+  "size": 68318630,
+  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.5.png",
   "title": "Updates now work the way you'd expect.",
   "notes": [
     "An Update button appears at the top when a new version comes out, even while you work",
     "Choosing Later keeps the button there, so you can update when it suits you",
-    "File has a Check for updates page that shows your version"
+    "File has a Check for updates page that shows your version",
+    "The update message only closes with its buttons, so a stray click can't hide it"
   ]
 }
