@@ -1,12 +1,13 @@
 {
-  "version": "0.4.3",
-  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.3/IFC-Studio-Setup-0.4.3.exe",
-  "sha256": "bddd004f467091cd25283de8288f3993a060c5c75dc521f7a3a9d894300533ad",
-  "size": 68317562,
-  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.3.png",
-  "title": "You can now check for updates whenever you like.",
+  "version": "0.4.4",
+  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.4/IFC-Studio-Setup-0.4.4.exe",
+  "sha256": "6f3fec99cb2da6e58c30ebc928fcad7cd1489f032a62de2c8adb83bdfda14ee9",
+  "size": 68314538,
+  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.4.png",
+  "title": "Updates now work the way you'd expect.",
   "notes": [
-    "Check for updates is in the account menu, at the top of the window",
-    "It tells you when you already have the latest version"
+    "An Update button appears at the top when a new version comes out, even while you work",
+    "Choosing Later keeps the button there, so you can update when it suits you",
+    "File has a Check for updates page that shows your version"
   ]
 }
