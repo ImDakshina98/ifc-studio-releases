@@ -1,15 +1,14 @@
 {
-  "version": "0.4.8",
-  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.8/IFC-Studio-Setup-0.4.8.exe",
-  "sha256": "b7ae7e467d2dc7a72a0dd1167ca85698675d18d70c6b8d2e2ac5f2c746c90252",
-  "size": 68393200,
-  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.8.png",
-  "title": "Export your 4D sequence in 4K.",
+  "version": "0.4.9",
+  "url": "https://github.com/ImDakshina98/ifc-studio-releases/releases/download/v0.4.9/IFC-Studio-Setup-0.4.9.exe",
+  "sha256": "e0eb0fcfc3351f6c00bd31e001ec4a904d7adb1180a698511ed12caa9086445b",
+  "size": 68398495,
+  "image": "https://raw.githubusercontent.com/ImDakshina98/ifc-studio-releases/main/update-0.4.9.png",
+  "title": "The window now fits your screen.",
   "notes": [
-    "4D planning, Export 4K makes a sharp 3840 x 2160 video of the whole programme",
-    "It's smooth even with big models, and working cranes keep moving",
-    "You see the progress, can cancel, and the video is kept until it's saved",
-    "4K is also a video size in File, Settings, 4D planning",
-    "Closing the window now always ends IFC Studio completely"
+    "IFC Studio opens inside your screen at any Windows scaling, with the taskbar showing",
+    "It opens where you left it, at the same size, on the same monitor",
+    "If that monitor isn't connected, it opens on the one that is",
+    "The Maximise button always shows the right icon"
   ]
 }
